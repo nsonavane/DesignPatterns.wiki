@@ -1,0 +1,1 @@
+This repository has all the assignments that I performed during completion of Design Patterns course for Master's [Computer Science].
